@@ -53,19 +53,19 @@ The following data cleaning and preprocessing steps were performed:
 
 I used box plots to visualise potential outliers in the numerical columns of the dataset. The IQR method was used to identify observations outside the calculated limits.
 
-![Outlier Detection Box Plots](images/outlier_boxplots.png)
+![Outlier Boxplots](images/outlier_boxplots.png)
 
 ### 2. Original Dataset Preview
 
 A preview of the original dataset before performing the cleaning operations.
 
-![Original Dataset Preview](images/dataset_preview.png)
+![Dataset Preview](images/dataset_preview.png)
 
 ### 3. Missing Value Analysis
 
 I examined the missing values in each column and used the `Unknown` category to handle missing categorical information.
 
-![Missing Value Analysis](images/missing_values.png)
+![Missing Values](images/missing_values.png)
 
 ### 4. Before-and-After Comparison
 
